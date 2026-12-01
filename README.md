@@ -54,17 +54,6 @@ Halo! Saya **Ikram Daffa**, seorang **Full-Stack Web Developer** yang berfokus m
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ikram-daffa/luckvault-game">LuckVault — Game, Top-Up QRIS &amp; E-Wallet</a></h3>
-      <p>
-        <a href="https://luckvault-game.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-luckvault--game.vercel.app-10b981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/ikram-daffa/luckvault-game"><img src="https://img.shields.io/badge/Repo-Source%20Code-0ea5e9?style=flat-square&logo=github" alt="Repo" /></a>
-      </p>
-      <p>Platform <i>interactive mini-games</i> (Tebak Koin, Dadu Hoki, Peti Harta) terintegrasi dengan sistem <b>Top-Up QRIS</b>, penukaran <b>Voucher Pulsa</b> semua operator, pencairan saldo <b>E-Wallet</b>, serta <b>Admin Dashboard</b> real-time.</p>
-      <p>
-        <code>React 19</code> <code>Vite 8</code> <code>Upstash Redis</code> <code>Vercel Blob</code> <code>QRIS</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/ikram-daffa/kebab-simpang">KEBAB SIMPANG — Online Ordering &amp; Admin</a></h3>
       <p>
         <a href="https://kebab-simpang.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-kebab--simpang.vercel.app-f59e0b?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
@@ -73,19 +62,6 @@ Halo! Saya **Ikram Daffa**, seorang **Full-Stack Web Developer** yang berfokus m
       <p>Aplikasi pemesanan kuliner <b>multi-page (12 halaman)</b> lengkap dengan keranjang belanja persisten, <b>QRIS kode unik 3 digit</b>, pelacakan pesanan <i>real-time</i> 4 tahap, dan panel Admin KPI &amp; laporan penjualan CSV.</p>
       <p>
         <code>Node.js</code> <code>Express 5</code> <code>Neon PostgreSQL</code> <code>SQLite</code> <code>QRIS</code>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://dra-pay.vercel.app">DraPay — Fintech PPOB &amp; Digital Payment</a></h3>
-      <p>
-        <a href="https://dra-pay.vercel.app"><img src="https://img.shields.io/badge/Live%20App-dra--pay.vercel.app-8b5cf6?style=flat-square&logo=vercel&logoColor=white" alt="Live App" /></a>
-        <img src="https://img.shields.io/badge/Status-Production%20Platform-6366f1?style=flat-square" alt="Status" />
-      </p>
-      <p>Platform <b>PPOB (Payment Point Online Bank)</b> &amp; produk digital terpadu untuk transaksi Pulsa, Paket Data, Top-Up Game populer, Token/Tagihan PLN, BPJS, PDAM, hingga pengisian saldo E-Wallet.</p>
-      <p>
-        <code>Next.js 15</code> <code>TypeScript</code> <code>Prisma ORM</code> <code>Tailwind CSS</code>
       </p>
     </td>
     <td width="50%" valign="top">
