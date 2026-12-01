@@ -167,13 +167,13 @@
         <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12.8">
           <text x="22" y="70"><tspan fill="#c084fc">const</tspan> <tspan fill="#38bdf8">clexonia</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#fbbf24">{</tspan></text>
           <text x="40" y="94"><tspan fill="#94a3b8">role:</tspan> <tspan fill="#34d399">&quot;Full-Stack Developer&quot;</tspan><tspan fill="#64748b">,</tspan></text>
-          <text x="40" y="118"><tspan fill="#94a3b8">location:</tspan> <tspan fill="#34d399">&quot;Indonesia 🇮🇩&quot;</tspan><tspan fill="#64748b">,</tspan></text>
+          <text x="40" y="118"><tspan fill="#94a3b8">location:</tspan> <tspan fill="#34d399">&quot;Indonesia ID&quot;</tspan><tspan fill="#64748b">,</tspan></text>
           <text x="40" y="142"><tspan fill="#94a3b8">specialties:</tspan> <tspan fill="#38bdf8">[</tspan></text>
           <text x="58" y="166"><tspan fill="#fcd34d">&quot;Web &amp; Cloud Apps&quot;</tspan><tspan fill="#64748b">,</tspan></text>
           <text x="58" y="190"><tspan fill="#fcd34d">&quot;QRIS &amp; Fintech PPOB&quot;</tspan><tspan fill="#64748b">,</tspan></text>
           <text x="58" y="214"><tspan fill="#fcd34d">&quot;Interactive UI/UX&quot;</tspan></text>
           <text x="40" y="238"><tspan fill="#38bdf8">]</tspan><tspan fill="#64748b">,</tspan></text>
-          <text x="40" y="260"><tspan fill="#94a3b8">shipping:</tspan> <tspan fill="#c084fc">true</tspan> <tspan fill="#64748b">// ⚡ Always building</tspan></text>
+          <text x="40" y="260"><tspan fill="#94a3b8">shipping:</tspan> <tspan fill="#c084fc">true</tspan> <tspan fill="#64748b">//  Always building</tspan></text>
         </g>
       </g>
     </g>
