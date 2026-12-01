@@ -100,13 +100,13 @@
 
     <!-- Main Headline -->
     <text x="64" y="138" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="46" font-weight="800" fill="#f8fafc" letter-spacing="-0.8">
-      Hi, I&apos;m <tspan fill="url(#titleGrad)">Clexonia</tspan>
+      Hi, I&apos;m <tspan fill="url(#titleGrad)">Ikram Daffa</tspan>
     </text>
 
     <!-- Terminal Role Prompt -->
     <g transform="translate(64, 162)">
       <rect x="0" y="0" width="600" height="38" rx="10" fill="#090d16" fill-opacity="0.75" stroke="#1e293b" stroke-width="1.2"/>
-      <text x="16" y="24" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14.5" font-weight="600" fill="#38bdf8">~/clexonia $</text>
+      <text x="16" y="24" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14.5" font-weight="600" fill="#38bdf8">~/ikram-daffa $</text>
       <text x="128" y="24" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14.5" fill="#e2e8f0">Full-Stack Web Dev • Fintech &amp; QRIS • Modern UI</text>
       <rect x="546" y="10" width="8" height="18" rx="1.5" fill="#34d399">
         <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
