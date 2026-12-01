@@ -81,5 +81,7 @@ Halo! Saya **Ikram Daffa**, seorang **Full-Stack Web Developer** yang berfokus m
 ---
 
 <div align="center">
+  <img src="./assets/mario-bros.svg" alt="Mario Bros Pixel Animation" width="100%" />
+  <br /><br />
   <img src="./assets/activity-wave.svg" alt="Contribution Activity & Footer Wave" width="100%" />
 </div>
