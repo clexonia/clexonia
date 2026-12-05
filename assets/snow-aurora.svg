@@ -29,6 +29,16 @@
       <stop offset="100%" stop-color="#020617" stop-opacity="0.88"/>
     </linearGradient>
 
+    <linearGradient id="auroraText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6ee7b7">
+        <animate attributeName="stop-color" values="#6ee7b7;#38bdf8;#c084fc;#6ee7b7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc">
+        <animate attributeName="stop-color" values="#c084fc;#6ee7b7;#38bdf8;#c084fc" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
     <filter id="snowAuroraBlur" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="14"/>
     </filter>
@@ -66,14 +76,15 @@
     </g>
 
     <!-- Center Dark Glassmorphic Card -->
-    <g transform="translate(260, 46)">
-      <rect x="0" y="0" width="680" height="128" rx="16" fill="url(#glassCard)" stroke="#334155" stroke-opacity="0.65" stroke-width="1.2"/>
-      <text x="340" y="38" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#38bdf8">AURORA BOREALIS  //  WINTER NIGHT EDITION</text>
-      <text x="340" y="76" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="25" font-weight="800" fill="#f8fafc" letter-spacing="-0.3">
-        Clean Architecture. Dark Aesthetic.
+    <g transform="translate(230, 42)">
+      <rect x="0" y="0" width="740" height="136" rx="18" fill="url(#glassCard)" stroke="#334155" stroke-opacity="0.65" stroke-width="1.2"/>
+      <rect x="270" y="0" width="200" height="2.5" rx="1.25" fill="url(#auroraText)"/>
+      <text x="370" y="38" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.4" fill="#6ee7b7">IKRAM DAFFA  •  FULL-STACK CRAFTSMAN</text>
+      <text x="370" y="80" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" fill="#f8fafc" letter-spacing="-0.4">
+        Code in the Dark. <tspan fill="url(#auroraText)">Ship Beyond Limits.</tspan>
       </text>
-      <text x="340" y="104" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#94a3b8">
-        Crafting modern web apps, payment systems &amp; interfaces under the aurora sky
+      <text x="370" y="112" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" fill="#cbd5e1">
+        Engineering fast web apps, automated QRIS flows &amp; pixel-perfect interfaces
       </text>
     </g>
 

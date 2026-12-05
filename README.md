@@ -50,7 +50,7 @@ Halo! Saya **Ikram Daffa**, seorang **Full-Stack Web Developer** yang berfokus m
 <br />
 
 <div align="center">
-  <img src="./assets/snow-aurora.svg?v=3" alt="Winter Night Snowfall & Aurora" width="100%" />
+  <img src="./assets/snow-aurora.svg?v=4" alt="Winter Night Snowfall & Aurora" width="100%" />
 </div>
 
 ---
