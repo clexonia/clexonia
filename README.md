@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ANIMATED HERO BANNER -->
-<img src="./assets/hero-banner.svg" alt="Ikram Daffa — Full-Stack Web Developer" width="100%" />
+<img src="./assets/hero-banner.svg?v=3" alt="Ikram Daffa — Full-Stack Web Developer" width="100%" />
 
 <br />
 
@@ -42,7 +42,7 @@ Halo! Saya **Ikram Daffa**, seorang **Full-Stack Web Developer** yang berfokus m
 ## Tech Arsenal & Spesialisasi
 
 <div align="center">
-  <img src="./assets/tech-arsenal.svg" alt="Tech Arsenal" width="100%" />
+  <img src="./assets/tech-arsenal.svg?v=3" alt="Tech Arsenal" width="100%" />
   <br /><br />
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css,nodejs,express,postgres,prisma,redis,sqlite,vercel,git,github,vscode&perline=9&theme=dark" alt="Tech Stack Icons" />
 </div>
@@ -50,7 +50,7 @@ Halo! Saya **Ikram Daffa**, seorang **Full-Stack Web Developer** yang berfokus m
 <br />
 
 <div align="center">
-  <img src="./assets/snow-aurora.svg" alt="Winter Night Snowfall & Aurora" width="100%" />
+  <img src="./assets/snow-aurora.svg?v=3" alt="Winter Night Snowfall & Aurora" width="100%" />
 </div>
 
 ---
@@ -87,7 +87,7 @@ Halo! Saya **Ikram Daffa**, seorang **Full-Stack Web Developer** yang berfokus m
 ---
 
 <div align="center">
-  <img src="./assets/mario-bros.svg" alt="Mario Bros Pixel Animation" width="100%" />
+  <img src="./assets/mario-bros.svg?v=3" alt="Mario Bros Pixel Animation" width="100%" />
   <br /><br />
-  <img src="./assets/activity-wave.svg" alt="Contribution Activity & Footer Wave" width="100%" />
+  <img src="./assets/activity-wave.svg?v=3" alt="Contribution Activity & Footer Wave" width="100%" />
 </div>
