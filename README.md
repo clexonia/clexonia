@@ -44,7 +44,13 @@ Halo! Saya **Ikram Daffa**, seorang **Full-Stack Web Developer** yang berfokus m
 <div align="center">
   <img src="./assets/tech-arsenal.svg" alt="Tech Arsenal" width="100%" />
   <br /><br />
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css,nodejs,express,postgres,prisma,redis,sqlite,vercel,git,github,vscode&perline=9" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css,nodejs,express,postgres,prisma,redis,sqlite,vercel,git,github,vscode&perline=9&theme=dark" alt="Tech Stack Icons" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/snow-aurora.svg" alt="Winter Night Snowfall & Aurora" width="100%" />
 </div>
 
 ---
